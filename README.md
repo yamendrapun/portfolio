@@ -9,3 +9,5 @@ python3 -m http.server 8000
 ```
 
 The text is in `index.html`, the design in `css/style.css` and the pictures in `images`. Every project picture has two sizes, 1100 and 700 pixels wide, so phones load the small one.
+
+`images/share.jpg` is the preview that LinkedIn and chat apps show when somebody shares the link.

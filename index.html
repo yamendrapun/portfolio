@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Yamendra Pun, full-stack developer in Tokyo</title>
     <meta name="description" content="Full-stack developer in Tokyo with more than 7 years of experience in Laravel, PHP, React and TypeScript. Works in English and Japanese (JLPT N2)." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yamendrapun.netlify.app/" />
+    <meta property="og:title" content="Yamendra Pun, full-stack developer in Tokyo" />
+    <meta property="og:description" content="Projects and experience with Laravel, PHP, React and TypeScript." />
+    <meta property="og:image" content="https://yamendrapun.netlify.app/images/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -50,8 +58,9 @@
 
       <section class="projects wrap" id="projects">
         <h2>Projects</h2>
+        <p class="projects__intro">Forkify is open to try and read. The code of the other three is private for now.</p>
 
-        <article class="project">
+        <article class="project project--main">
           <a class="project__picture" href="images/studybridge-1100.webp" aria-label="Open a larger picture of StudyBridge">
             <img src="images/studybridge-1100.webp" srcset="images/studybridge-700.webp 700w, images/studybridge-1100.webp 1100w"
               sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550"
@@ -66,47 +75,46 @@
               <li>Gives four roles different rights and keeps the branches apart</li>
             </ul>
             <p class="project__tech">Laravel, PHP, MySQL, Tailwind CSS, Docker</p>
-            <p class="project__note">The code is private for now.</p>
           </div>
         </article>
 
-        <article class="project">
-          <a class="project__picture" href="images/dealerhub-1100.webp" aria-label="Open a larger picture of DealerHub">
-            <img src="images/dealerhub-1100.webp" srcset="images/dealerhub-700.webp 700w, images/dealerhub-1100.webp 1100w"
-              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550" loading="lazy"
-              alt="The DealerHub home page, with a product search, news and categories" />
-          </a>
-          <div class="project__text">
-            <h3>DealerHub</h3>
-            <p class="project__lead">A company website with products, dealers and events, and an admin area to manage them.</p>
-            <ul>
-              <li>Visitors search products, find a dealer in their town and ask questions</li>
-              <li>Admins manage everything themselves, from products to the slides on the home page</li>
-              <li>Pictures are checked, made smaller and saved in a fast format</li>
-            </ul>
-            <p class="project__tech">Laravel, PHP, MySQL, Tailwind CSS, Docker</p>
-            <p class="project__note">The code is private for now.</p>
-          </div>
-        </article>
+        <div class="projects__pair">
+          <article class="project">
+            <a class="project__picture" href="images/dealerhub-1100.webp" aria-label="Open a larger picture of DealerHub">
+              <img src="images/dealerhub-1100.webp" srcset="images/dealerhub-700.webp 700w, images/dealerhub-1100.webp 1100w"
+                sizes="(min-width: 60em) 34rem, 100vw" width="1100" height="550" loading="lazy"
+                alt="The DealerHub home page, with a product search, news and categories" />
+            </a>
+            <div class="project__text">
+              <h3>DealerHub</h3>
+              <p class="project__lead">A company website with products, dealers and events, and an admin area to manage them.</p>
+              <ul>
+                <li>Visitors search products, find a dealer in their town and ask questions</li>
+                <li>Admins manage everything themselves, from products to the slides on the home page</li>
+                <li>Pictures are checked, made smaller and saved in a fast format</li>
+              </ul>
+              <p class="project__tech">Laravel, PHP, MySQL, Tailwind CSS, Docker</p>
+            </div>
+          </article>
 
-        <article class="project">
-          <a class="project__picture" href="images/workopia-1100.webp" aria-label="Open a larger picture of Workopia">
-            <img src="images/workopia-1100.webp" srcset="images/workopia-700.webp 700w, images/workopia-1100.webp 1100w"
-              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550" loading="lazy"
-              alt="The Workopia home page, with a job search and recent jobs" />
-          </a>
-          <div class="project__text">
-            <h3>Workopia</h3>
-            <p class="project__lead">A job board where employers post jobs and job seekers search, save and apply.</p>
-            <ul>
-              <li>Built without a framework, to show how routing, login and security work underneath</li>
-              <li>Filters by job type, workplace and salary</li>
-              <li>Applications with a PDF resume, and emails when the status changes</li>
-            </ul>
-            <p class="project__tech">PHP, MySQL, JavaScript, Docker</p>
-            <p class="project__note">The code is private for now.</p>
-          </div>
-        </article>
+          <article class="project">
+            <a class="project__picture" href="images/workopia-1100.webp" aria-label="Open a larger picture of Workopia">
+              <img src="images/workopia-1100.webp" srcset="images/workopia-700.webp 700w, images/workopia-1100.webp 1100w"
+                sizes="(min-width: 60em) 34rem, 100vw" width="1100" height="550" loading="lazy"
+                alt="The Workopia home page, with a job search and recent jobs" />
+            </a>
+            <div class="project__text">
+              <h3>Workopia</h3>
+              <p class="project__lead">A job board where employers post jobs and job seekers search, save and apply.</p>
+              <ul>
+                <li>Built without a framework, to show how routing, login and security work underneath</li>
+                <li>Filters by job type, workplace and salary</li>
+                <li>Applications with a PDF resume, and emails when the status changes</li>
+              </ul>
+              <p class="project__tech">PHP, MySQL, JavaScript, Docker</p>
+            </div>
+          </article>
+        </div>
 
         <article class="project">
           <a class="project__picture" href="images/forkify-1100.webp" aria-label="Open a larger picture of Forkify">
