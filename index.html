@@ -24,9 +24,8 @@
     <a class="skip" href="#main">Skip to the content</a>
 
     <header class="header wrap">
-      <a class="header__name" href="#main">
-        <img src="images/favicon.svg" alt="" width="32" height="32" />
-        <span>Yamendra Pun</span>
+      <a class="header__logo" href="#main">
+        <img src="images/favicon.svg" alt="Yamendra Pun" width="40" height="40" />
       </a>
       <nav aria-label="Main">
         <a href="#projects">Projects</a>
@@ -42,14 +41,16 @@
           <p class="intro__role">Full-stack developer in Tokyo</p>
           <p class="intro__text">
             I have more than 7 years of experience in web development, with Laravel and PHP on
-            the back end and React and TypeScript on the front end. I'm comfortable working in both
+            the back end and React and TypeScript on the front end. I’m comfortable working in both
             English and Japanese (JLPT N2).
           </p>
           <p class="intro__links">
             <a class="button" href="#projects">See my projects</a>
             <a class="button button--outline" href="Yamendra-Pun-Resume.pdf" download>Download resume (PDF)</a>
-            <a class="link" href="https://www.linkedin.com/in/punyamendra/">LinkedIn</a>
-            <a class="link" href="https://github.com/yamendrapun">GitHub</a>
+            <span class="intro__profiles">
+              <a class="link" href="https://www.linkedin.com/in/punyamendra/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="link" href="https://github.com/yamendrapun" target="_blank" rel="noopener">GitHub</a>
+            </span>
           </p>
         </div>
         <div class="intro__photo">
@@ -69,13 +70,13 @@
           </a>
           <div class="project__text">
             <h3>StudyBridge</h3>
-            <p class="project__lead">A management system for study-abroad agencies.</p>
+            <p class="project__lead">A management system for <span class="nowrap">study-abroad</span> agencies.</p>
             <ul>
-              <li>Student tracking from the first enquiry through counseling and registration to a signed agreement</li>
+              <li>Student tracking from the first inquiry through counseling and registration to a signed agreement</li>
               <li>Follow-up reminders that show staff which calls are due today and which are overdue</li>
               <li>Role-based access for four staff roles, with separate data for each branch</li>
             </ul>
-            <p class="project__tech">Laravel, PHP, MySQL, Tailwind CSS, Docker</p>
+            <p class="project__tech">Laravel, PHP, MySQL, Tailwind&nbsp;CSS, Docker</p>
           </div>
         </article>
 
@@ -93,7 +94,7 @@
               <li>Organizer dashboard for publishing events, drawing teams and entering scores</li>
               <li>Nepali and English versions, with a language button at the top of the page</li>
             </ul>
-            <p class="project__tech">Next.js, React, TypeScript, PostgreSQL, Tailwind CSS</p>
+            <p class="project__tech">Next.js, React, TypeScript, PostgreSQL, Tailwind&nbsp;CSS</p>
             <p class="project__links">
               <a class="button" href="https://khelkud-myagdi.vercel.app/" target="_blank" rel="noopener">Live demo</a>
               <a class="link" href="https://github.com/yamendrapun/khelkud-myagdi" target="_blank" rel="noopener">Source code</a>
@@ -112,11 +113,11 @@
               <h3>DealerHub</h3>
               <p class="project__lead">A company website with a product catalog, a dealer directory and an admin area.</p>
               <ul>
-                <li>Product search, dealer search by town and an enquiry form</li>
+                <li>Product search, dealer search by town and an inquiry form</li>
                 <li>Admin area for managing all content, from products to the home page slides</li>
                 <li>Uploaded images are checked, resized and compressed automatically</li>
               </ul>
-              <p class="project__tech">Laravel, PHP, MySQL, Tailwind CSS, Docker</p>
+              <p class="project__tech">Laravel, PHP, MySQL, Tailwind&nbsp;CSS, Docker</p>
             </div>
           </article>
 
@@ -163,10 +164,10 @@
       </section>
 
       <section class="experience wrap" id="experience">
-        <h2>Experience</h2>
+        <h2>Experience and education</h2>
         <ol>
           <li>
-            <p class="experience__when">Jul 2023 to now</p>
+            <p class="experience__when">Jul 2023 – Present</p>
             <div>
               <h3>System Engineer</h3>
               <p class="experience__where">Tocca Systems, Tokyo</p>
@@ -175,7 +176,7 @@
             </div>
           </li>
           <li>
-            <p class="experience__when">Sep 2021 to Jun 2023</p>
+            <p class="experience__when">Sep 2021 – Jun 2023</p>
             <div>
               <h3>Frontend Developer</h3>
               <p class="experience__where">Eureka, Nagano</p>
@@ -184,7 +185,7 @@
             </div>
           </li>
           <li>
-            <p class="experience__when">Feb 2019 to Aug 2021</p>
+            <p class="experience__when">Feb 2019 – Aug 2021</p>
             <div>
               <h3>Information Technology Engineer</h3>
               <p class="experience__where">Yume Technology, Tokyo</p>
@@ -192,7 +193,7 @@
             </div>
           </li>
           <li>
-            <p class="experience__when">Apr 2017 to Dec 2018</p>
+            <p class="experience__when">Apr 2017 – Dec 2018</p>
             <div>
               <h3>Japanese language studies</h3>
               <p class="experience__where">Japanese language school, Tokyo</p>
@@ -200,7 +201,7 @@
             </div>
           </li>
           <li>
-            <p class="experience__when">Sep 2014 to Feb 2017</p>
+            <p class="experience__when">Sep 2014 – Feb 2017</p>
             <div>
               <h3>Web Developer</h3>
               <p class="experience__where">iSewa, Kathmandu</p>
@@ -209,7 +210,7 @@
             </div>
           </li>
           <li>
-            <p class="experience__when">2010 to 2014</p>
+            <p class="experience__when">2010 – 2014</p>
             <div>
               <h3>BSc (Hons) Computing, first class honours</h3>
               <p class="experience__where">University of Portsmouth</p>
@@ -228,19 +229,16 @@
             </div>
             <div>
               <dt>Front end</dt>
-              <dd>React, TypeScript, Redux, Next.js, JavaScript, Tailwind CSS</dd>
+              <dd>React, TypeScript, Redux, Next.js, JavaScript, Tailwind&nbsp;CSS</dd>
             </div>
             <div>
-              <dt>Tools</dt>
-              <dd>Git, GitHub Actions, Docker</dd>
-            </div>
-            <div>
-              <dt>Testing</dt>
-              <dd>PHPUnit, with tests that run on every push</dd>
+              <dt>Tools and testing</dt>
+              <dd>Git, GitHub Actions, Docker, PHPUnit</dd>
             </div>
             <div>
               <dt>Languages</dt>
-              <dd>English (business level), Japanese (JLPT N2, business level)</dd>
+              <dd>English (business level)</dd>
+              <dd>Japanese (JLPT N2, business level)</dd>
             </div>
           </dl>
         </div>
@@ -254,8 +252,8 @@
         <p><a class="contact__email" href="mailto:punyamendra@gmail.com">punyamendra@gmail.com</a></p>
         <p class="contact__more">
           <a href="Yamendra-Pun-Resume.pdf" download>Resume (PDF)</a>
-          <a href="https://www.linkedin.com/in/punyamendra/">LinkedIn</a>
-          <a href="https://github.com/yamendrapun">GitHub</a>
+          <a href="https://www.linkedin.com/in/punyamendra/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/yamendrapun" target="_blank" rel="noopener">GitHub</a>
           <a href="#main">Back to the top</a>
         </p>
         <p class="contact__copyright">© 2026 Yamendra Pun</p>
