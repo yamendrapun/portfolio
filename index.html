@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yamendra Pun, full-stack developer in Tokyo</title>
+    <meta name="description" content="Full-stack developer in Tokyo with more than 7 years of experience in Laravel, PHP, React and TypeScript. Works in English and Japanese (JLPT N2)." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="header wrap">
+      <a class="header__name" href="#main">
+        <img src="images/favicon.svg" alt="" width="32" height="32" />
+        <span>Yamendra Pun</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="intro wrap">
+        <div>
+          <h1>Yamendra Pun</h1>
+          <p class="intro__role">Full-stack developer in Tokyo</p>
+          <p class="intro__text">
+            I have more than 7 years of experience in web development, with Laravel and PHP on
+            the back end and React and TypeScript on the front end. I work in English and
+            Japanese (JLPT N2).
+          </p>
+          <p class="intro__links">
+            <a class="button" href="#projects">See my projects</a>
+            <a class="link" href="https://www.linkedin.com/in/punyamendra/">LinkedIn</a>
+            <a class="link" href="https://github.com/yamendrapun">GitHub</a>
+          </p>
+        </div>
+        <div class="intro__photo">
+          <img src="images/yamendra-pun.webp" alt="Yamendra Pun" width="720" height="883" />
+        </div>
+      </section>
+
+      <section class="projects wrap" id="projects">
+        <h2>Projects</h2>
+
+        <article class="project">
+          <a class="project__picture" href="images/studybridge-1100.webp" aria-label="Open a larger picture of StudyBridge">
+            <img src="images/studybridge-1100.webp" srcset="images/studybridge-700.webp 700w, images/studybridge-1100.webp 1100w"
+              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550"
+              alt="The StudyBridge dashboard, with students per stage, enquiries per month and who is waiting" />
+          </a>
+          <div class="project__text">
+            <h3>StudyBridge</h3>
+            <p class="project__lead">An office system for companies that help students study abroad.</p>
+            <ul>
+              <li>Follows each student from the first enquiry to counseling, registration and a signed agreement</li>
+              <li>Reminds staff who to call today and which calls are overdue</li>
+              <li>Gives four roles different rights and keeps the branches apart</li>
+            </ul>
+            <p class="project__tech">Laravel, PHP, MySQL, Tailwind CSS, Docker</p>
+            <p class="project__note">The code is private for now.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__picture" href="images/dealerhub-1100.webp" aria-label="Open a larger picture of DealerHub">
+            <img src="images/dealerhub-1100.webp" srcset="images/dealerhub-700.webp 700w, images/dealerhub-1100.webp 1100w"
+              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550" loading="lazy"
+              alt="The DealerHub home page, with a product search, news and categories" />
+          </a>
+          <div class="project__text">
+            <h3>DealerHub</h3>
+            <p class="project__lead">A company website with products, dealers and events, and an admin area to manage them.</p>
+            <ul>
+              <li>Visitors search products, find a dealer in their town and ask questions</li>
+              <li>Admins manage everything themselves, from products to the slides on the home page</li>
+              <li>Pictures are checked, made smaller and saved in a fast format</li>
+            </ul>
+            <p class="project__tech">Laravel, PHP, MySQL, Tailwind CSS, Docker</p>
+            <p class="project__note">The code is private for now.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__picture" href="images/workopia-1100.webp" aria-label="Open a larger picture of Workopia">
+            <img src="images/workopia-1100.webp" srcset="images/workopia-700.webp 700w, images/workopia-1100.webp 1100w"
+              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550" loading="lazy"
+              alt="The Workopia home page, with a job search and recent jobs" />
+          </a>
+          <div class="project__text">
+            <h3>Workopia</h3>
+            <p class="project__lead">A job board where employers post jobs and job seekers search, save and apply.</p>
+            <ul>
+              <li>Built without a framework, to show how routing, login and security work underneath</li>
+              <li>Filters by job type, workplace and salary</li>
+              <li>Applications with a PDF resume, and emails when the status changes</li>
+            </ul>
+            <p class="project__tech">PHP, MySQL, JavaScript, Docker</p>
+            <p class="project__note">The code is private for now.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__picture" href="images/forkify-1100.webp" aria-label="Open a larger picture of Forkify">
+            <img src="images/forkify-1100.webp" srcset="images/forkify-700.webp 700w, images/forkify-1100.webp 1100w"
+              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550" loading="lazy"
+              alt="A pizza recipe in Forkify, next to the search results" />
+          </a>
+          <div class="project__text">
+            <h3>Forkify</h3>
+            <p class="project__lead">A recipe app that turns any recipe into a shopping list.</p>
+            <ul>
+              <li>Search recipes, change the servings and save favorites</li>
+              <li>Add your own recipes, with checks that explain what to fix</li>
+              <li>Started in Jonas Schmedtmann’s JavaScript course, then improved with my own features and a phone layout</li>
+            </ul>
+            <p class="project__tech">JavaScript, Sass, Parcel, REST API</p>
+            <p class="project__links">
+              <a class="button" href="https://forkify-yamendra.netlify.app/">Open the demo</a>
+              <a class="link" href="https://github.com/yamendrapun/forkify-app">See the code</a>
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="experience wrap" id="experience">
+        <h2>Experience</h2>
+        <ol>
+          <li>
+            <p class="experience__when">Jul 2023 to now</p>
+            <div>
+              <h3>System Engineer</h3>
+              <p class="experience__where">Tocca Systems, Tokyo</p>
+              <p>I develop and maintain web applications on the back end and the front end, from design documents to testing.</p>
+              <p class="experience__tech">Laravel, PHP, JavaScript</p>
+            </div>
+          </li>
+          <li>
+            <p class="experience__when">Sep 2021 to Jun 2023</p>
+            <div>
+              <h3>Frontend Developer</h3>
+              <p class="experience__where">Eureka, Nagano</p>
+              <p>I built features and reusable parts of the interface, tested them and fixed bugs.</p>
+              <p class="experience__tech">React, TypeScript, Redux, Material UI</p>
+            </div>
+          </li>
+          <li>
+            <p class="experience__when">Feb 2019 to Aug 2021</p>
+            <div>
+              <h3>Information Technology Engineer</h3>
+              <p class="experience__where">Yume Technology, Tokyo</p>
+              <p>I tested mobile communication systems, worked with clients overseas and translated documents between Japanese and English.</p>
+            </div>
+          </li>
+          <li>
+            <p class="experience__when">Sep 2014 to Feb 2017</p>
+            <div>
+              <h3>Web Developer</h3>
+              <p class="experience__where">iSewa, Kathmandu</p>
+              <p>I built web applications, designed their databases and wrote the user manuals.</p>
+              <p class="experience__tech">Laravel, PHP, MySQL</p>
+            </div>
+          </li>
+          <li>
+            <p class="experience__when">2010 to 2014</p>
+            <div>
+              <h3>BSc (Hons) Computing, first class honours</h3>
+              <p class="experience__where">University of Portsmouth</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="skills" id="skills">
+        <div class="wrap">
+          <h2>Skills and languages</h2>
+          <dl>
+            <div>
+              <dt>Back end</dt>
+              <dd>Laravel, PHP, MySQL</dd>
+            </div>
+            <div>
+              <dt>Front end</dt>
+              <dd>React, TypeScript, Redux, Next.js, JavaScript, Tailwind CSS, Sass</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Git, GitHub Actions, Docker</dd>
+            </div>
+            <div>
+              <dt>Testing</dt>
+              <dd>PHPUnit, with tests that run on every push</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>English (fluent), Japanese (JLPT N2, business level)</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <p>Do you want to talk about a project or a role? Write me an email.</p>
+        <p><a class="contact__email" href="mailto:punyamendra@gmail.com">punyamendra@gmail.com</a></p>
+        <p class="contact__more">
+          <a href="https://www.linkedin.com/in/punyamendra/">LinkedIn</a>
+          <a href="https://github.com/yamendrapun">GitHub</a>
+          <a href="#main">Back to the top</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

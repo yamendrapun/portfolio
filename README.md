@@ -1,0 +1,11 @@
+# Portfolio
+
+My portfolio page, in plain HTML and CSS. There is nothing to install or build.
+
+To see it on your computer, run this and open http://localhost:8000:
+
+```bash
+python3 -m http.server 8000
+```
+
+The text is in `index.html`, the design in `css/style.css` and the pictures in `images`. Every project picture has two sizes, 1100 and 700 pixels wide, so phones load the small one.
