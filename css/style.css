@@ -281,8 +281,34 @@ main {
   padding-block: clamp(2.5rem, 5vw, 4rem);
 }
 
-.project + .project {
-  border-top: 1px solid var(--line);
+.projects__intro {
+  margin-top: 1rem;
+  font-size: 1.1875rem;
+}
+
+/* The main project gets a tinted band as wide as the window */
+.project--main {
+  position: relative;
+  isolation: isolate;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+.project--main::before {
+  content: '';
+  position: absolute;
+  inset: 0 calc(50% - 50vw);
+  z-index: -1;
+  background: var(--mist);
+}
+
+.project.project--main h3 {
+  font-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.5rem);
+}
+
+.projects__pair {
+  display: grid;
+  gap: 0 3.5rem;
+  padding-block: clamp(1rem, 3vw, 2rem);
 }
 
 .project__picture {
@@ -341,18 +367,28 @@ main {
   font-weight: 700;
 }
 
-.project__note {
-  margin-top: 0.25rem;
-}
-
 .project__links {
   margin-top: 1.25rem;
 }
 
 @media (min-width: 60em) {
   .project {
-    grid-template-columns: 1.55fr 1fr;
+    grid-template-columns: 1.7fr 1fr;
     gap: 3.5rem;
+  }
+
+  .projects__pair {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .projects__pair .project {
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 1.75rem;
+  }
+
+  .projects__pair + .project {
+    border-top: 1px solid var(--line);
   }
 }
 
