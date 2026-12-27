@@ -191,7 +191,7 @@ a {
 
 /* Introduction */
 
-/* The green band is as wide as the window, scroll bar included */
+/* The band behind the main project is as wide as the window, scroll bar included */
 main {
   overflow-x: clip;
 }
@@ -244,21 +244,10 @@ main {
 }
 
 .intro__photo {
-  position: relative;
   max-width: 24rem;
 }
 
-/* The green band comes from my first portfolio */
-.intro__photo::before {
-  content: '';
-  position: absolute;
-  inset: auto -1.25rem 2.5rem -1.25rem;
-  height: 38%;
-  background: var(--green);
-}
-
 .intro__photo img {
-  position: relative;
   width: 100%;
   border-radius: 8px;
 }
@@ -270,17 +259,6 @@ main {
 
   .intro__photo {
     justify-self: end;
-  }
-
-  .intro__photo::before {
-    left: -2.5rem;
-    right: calc(50% - 50vw);
-  }
-}
-
-@media (min-width: 72em) {
-  .intro__photo::before {
-    right: calc((72rem - 100vw) / 2);
   }
 }
 
