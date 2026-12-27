@@ -524,6 +524,11 @@ main {
   margin-left: auto;
 }
 
+.contact__copyright {
+  margin-top: 1rem;
+  font-size: 0.9375rem;
+}
+
 .contact :focus-visible {
   outline-color: var(--green);
 }
