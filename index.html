@@ -63,9 +63,31 @@
         <p class="projects__intro">Selected web applications, from business systems to public websites.</p>
 
         <article class="project project--main">
+          <a class="project__picture" href="images/tekala-1100.webp" aria-label="Open a larger picture of Tekala">
+            <img src="images/tekala-1100.webp" srcset="images/tekala-700.webp 700w, images/tekala-1100.webp 1100w"
+              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550"
+              alt="The Tekala home page, with patterns from Nepal and Japan and the newest crafts" />
+          </a>
+          <div class="project__text">
+            <h3>Tekala</h3>
+            <p class="project__lead">An online shop for handmade crafts from Nepal and Japan.</p>
+            <ul>
+              <li>Cart, checkout and test payments with Stripe, reviews, and votes for the next products</li>
+              <li>Admin area for orders, refunds, products and stock, open to visitors of the demo</li>
+              <li>Versioned REST API with JWT login, and a React website in English and Japanese</li>
+            </ul>
+            <p class="project__tech">Laravel, PHP, React, TypeScript, MySQL, Docker</p>
+            <p class="project__links">
+              <a class="button" href="https://tekala.laravel.cloud" target="_blank" rel="noopener">Live demo</a>
+              <a class="link" href="https://github.com/yamendrapun/tekala" target="_blank" rel="noopener">Source code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
           <a class="project__picture" href="images/studybridge-1100.webp" aria-label="Open a larger picture of StudyBridge">
             <img src="images/studybridge-1100.webp" srcset="images/studybridge-700.webp 700w, images/studybridge-1100.webp 1100w"
-              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550"
+              sizes="(min-width: 60em) 41rem, 100vw" width="1100" height="550" loading="lazy"
               alt="The StudyBridge dashboard, with students per stage, enquiries per month and who is waiting" />
           </a>
           <div class="project__text">
